@@ -1,0 +1,16 @@
+F:\Github\CounterText\bin\Debug\net10.0\CounterText.exe
+F:\Github\CounterText\bin\Debug\net10.0\CounterText.deps.json
+F:\Github\CounterText\bin\Debug\net10.0\CounterText.runtimeconfig.json
+F:\Github\CounterText\bin\Debug\net10.0\CounterText.runtimeconfig.dev.json
+F:\Github\CounterText\bin\Debug\net10.0\CounterText.dll
+F:\Github\CounterText\bin\Debug\net10.0\CounterText.pdb
+F:\Github\CounterText\obj\Debug\net10.0\CounterText.GeneratedMSBuildEditorConfig.editorconfig
+F:\Github\CounterText\obj\Debug\net10.0\CounterText.AssemblyInfoInputs.cache
+F:\Github\CounterText\obj\Debug\net10.0\CounterText.AssemblyInfo.cs
+F:\Github\CounterText\obj\Debug\net10.0\CounterText.csproj.CoreCompileInputs.cache
+F:\Github\CounterText\obj\Debug\net10.0\CounterText.dll
+F:\Github\CounterText\obj\Debug\net10.0\refint\CounterText.dll
+F:\Github\CounterText\obj\Debug\net10.0\CounterText.pdb
+F:\Github\CounterText\obj\Debug\net10.0\CounterText.genruntimeconfig.cache
+F:\Github\CounterText\obj\Debug\net10.0\ref\CounterText.dll
+F:\Github\CounterText\obj\Debug\net10.0\CounterT.AB527F2E.Up2Date
